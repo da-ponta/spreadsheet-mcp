@@ -51,7 +51,6 @@ npm run build
 
 このサーバーは以下の認証情報ファイルを使用します：
 
-- **Client Secrets**: `/Users/yuta.ida/workspace/server/config/client_secrets_pokota_supporter.json`
 - **Credential Store**: `./config/credentials.json`（自動作成）
 
 初回実行時、ブラウザが開いて認証フローが始まります。個人の Google アカウントでログインして権限を許可してください。
@@ -65,7 +64,7 @@ Cursor の MCP 設定ファイル (`~/.cursor/mcp.json` または プロジェ�
   "mcpServers": {
     "spreadsheet": {
       "command": "node",
-      "args": ["/Users/yuta.ida/workspace/spreadsheet-mcp/dist/index.js"]
+      "args": ["~/spreadsheet-mcp/dist/index.js"]
     }
   }
 }

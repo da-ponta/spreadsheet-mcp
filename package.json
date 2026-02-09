@@ -1,0 +1,30 @@
+{
+  "name": "spreadsheet-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Google Spreadsheet operations",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "test:manual": "tsc && node dist/test/manual-test.js",
+    "test:write": "tsc && node dist/test/manual-test.js --write"
+  },
+  "keywords": [
+    "mcp",
+    "google-sheets",
+    "spreadsheet"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
+
